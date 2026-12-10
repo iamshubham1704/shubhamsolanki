@@ -24,11 +24,11 @@ const jetbrains = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Shubham Solanki — Product Engineer & AI Builder",
   description:
-    "Shubham Solanki builds products people come back to. CollegePaglu, MicroKahani and Broll AI.",
+    "Shubham Solanki is a product engineer building AI and mobile products. Explore Broll AI, CollegePaglu and his founding engineering work at MicroKahani.",
   keywords: ["Shubham Solanki", "Product Engineer", "AI Builder", "Full Stack Developer", "Broll AI", "CollegePaglu"],
   openGraph: {
     title: "Shubham Solanki — Product Engineer & AI Builder",
-    description: "I turn wild ideas into live products.",
+    description: "Selected projects and experience in AI, mobile and backend engineering.",
     type: "website",
   },
 };
